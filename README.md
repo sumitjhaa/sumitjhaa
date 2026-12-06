@@ -3,7 +3,7 @@
 <pre>
 ※ sumitjhaa ──────────────────────────────────────────────
     OS.......................  Fedora, windows 11, Android 16
-    Uptime...................  <!--UPTIME-->26 years, 4 months, 11 days<!--/UPTIME-->
+    Uptime...................  <!--UPTIME-->26 years, 4 months, 12 days<!--/UPTIME-->
     Host.....................  Xorpass Tech. Corp
     Undergrad................  MNNIT Allahabad, Prayagraj
     IDE......................  zed, nano, vim, jupyter
@@ -28,12 +28,12 @@
     Github...................  <a href="https://github.com/sumitjhaa">sumitjhaa</a>
 
 ※ GitHub Stats ───────────────────────────────────────────
-    Repos....................  <!--REPOS-->15<!--/REPOS-->
+    Repos....................  <!--REPOS-->16<!--/REPOS-->
     Stars....................  <!--STARS-->0<!--/STARS-->
-    Commits..................  <!--COMMITS-->370<!--/COMMITS-->
+    Commits..................  <!--COMMITS-->375<!--/COMMITS-->
     Followers................  <!--FOLLOWERS-->2<!--/FOLLOWERS-->
     PRs......................  <!--PR_ISSUES-->4<!--/PR_ISSUES-->
     Issues...................  <!--ISSUES-->1<!--/ISSUES-->
-    Top Languages............  <!--LANGUAGES-->TypeScript, Python, Jupyter Notebook, HTML, CSS<!--/LANGUAGES-->
-    Lines of Code............  <!--LOC_START-->620.2K lines (29.6 MB)<!--LOC_END-->
+    Top Languages............  <!--LANGUAGES-->TypeScript, Python, Jupyter Notebook, JavaScript, HTML<!--/LANGUAGES-->
+    Lines of Code............  <!--LOC_START-->628.7K lines (30.0 MB)<!--LOC_END-->
 </pre>
