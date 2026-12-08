@@ -16,104 +16,104 @@
 
   
     <g opacity="0" style="animation:fadeBadge 0.3s 0.1s forwards">
-      <rect x="10" y="10" width="310.606620736979" height="230" rx="3"
+      <rect x="10" y="10" width="315.5787198883968" height="230" rx="3"
             fill="#c4a7e7" opacity="0.9"/>
-      <text x="165.0" y="122" text-anchor="middle"
+      <text x="167.0" y="122" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="14" fill="#191724" font-weight="bold">
         Jupyter Notebook
       </text>
-      <text x="165.0" y="139" text-anchor="middle"
+      <text x="167.0" y="139" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="13" fill="#191724" opacity="0.85">
-        81%
+        83%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.16s forwards">
-      <rect x="320.606620736979" y="10" width="69.39337926302102" height="76.91136923504914" rx="3"
+      <rect x="325.5787198883968" y="10" width="64.42128011160321" height="76.64533193302853" rx="3"
             fill="#f1e05a" opacity="0.9"/>
-      <text x="354.606620736979" y="45.0" text-anchor="middle"
-            font-family="'JetBrains Mono',monospace" font-size="13" fill="#191724" font-weight="bold">
+      <text x="357.5787198883968" y="45.0" text-anchor="middle"
+            font-family="'JetBrains Mono',monospace" font-size="12" fill="#191724" font-weight="bold">
         JavaScript
       </text>
-      <text x="354.606620736979" y="61.0" text-anchor="middle"
-            font-family="'JetBrains Mono',monospace" font-size="12" fill="#191724" opacity="0.85">
+      <text x="357.5787198883968" y="60.0" text-anchor="middle"
+            font-family="'JetBrains Mono',monospace" font-size="11" fill="#191724" opacity="0.85">
         6%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.22s forwards">
-      <rect x="320.606620736979" y="86.91136923504914" width="69.39337926302102" height="67.74957767035308" rx="3"
+      <rect x="325.5787198883968" y="86.64533193302853" width="64.42128011160321" height="67.51523110968564" rx="3"
             fill="#3178c6" opacity="0.9"/>
-      <text x="354.606620736979" y="116.91136923504914" text-anchor="middle"
-            font-family="'JetBrains Mono',monospace" font-size="13" fill="#e0def4" font-weight="bold">
+      <text x="357.5787198883968" y="116.64533193302853" text-anchor="middle"
+            font-family="'JetBrains Mono',monospace" font-size="12" fill="#e0def4" font-weight="bold">
         TypeScript
       </text>
-      <text x="354.606620736979" y="132.91136923504914" text-anchor="middle"
-            font-family="'JetBrains Mono',monospace" font-size="12" fill="#e0def4" opacity="0.85">
+      <text x="357.5787198883968" y="131.64533193302853" text-anchor="middle"
+            font-family="'JetBrains Mono',monospace" font-size="11" fill="#e0def4" opacity="0.85">
         5%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.28s forwards">
-      <rect x="320.606620736979" y="154.66094690540223" width="69.39337926302102" height="37.48634232287354" rx="3"
+      <rect x="325.5787198883968" y="154.16056304271416" width="64.42128011160321" height="38.152249257048865" rx="3"
             fill="#3572A5" opacity="0.9"/>
-      <text x="354.606620736979" y="169.66094690540223" text-anchor="middle"
+      <text x="357.5787198883968" y="170.16056304271416" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="8" fill="#e0def4" font-weight="bold">
         Python
       </text>
-      <text x="354.606620736979" y="180.66094690540223" text-anchor="middle"
+      <text x="357.5787198883968" y="181.16056304271416" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="7" fill="#e0def4" opacity="0.85">
         3%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.34s forwards">
-      <rect x="320.606620736979" y="192.14728922827575" width="43.19442397349892" height="24.88692543015732" rx="3"
+      <rect x="325.5787198883968" y="192.31281229976304" width="40.099503952806664" height="24.800841271691862" rx="3"
             fill="#563d7c" opacity="0.9"/>
-      <text x="341.606620736979" y="201.14728922827575" text-anchor="middle"
+      <text x="345.5787198883968" y="201.31281229976304" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="8" fill="#e0def4" font-weight="bold">
         CSS
       </text>
-      <text x="341.606620736979" y="212.14728922827575" text-anchor="middle"
+      <text x="345.5787198883968" y="212.31281229976304" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="7" fill="#e0def4" opacity="0.85">
         1%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.4s forwards">
-      <rect x="320.606620736979" y="217.0342146584331" width="43.19442397349892" height="22.965785341566928" rx="3"
+      <rect x="325.5787198883968" y="217.1136535714549" width="40.099503952806664" height="22.8863464285451" rx="3"
             fill="#c4a7e7" opacity="0.9"/>
-      <text x="341.606620736979" y="225.0342146584331" text-anchor="middle"
+      <text x="345.5787198883968" y="225.1136535714549" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="8" fill="#191724" font-weight="bold">
         TeX
       </text>
-      <text x="341.606620736979" y="236.0342146584331" text-anchor="middle"
+      <text x="345.5787198883968" y="236.1136535714549" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="7" fill="#191724" opacity="0.85">
         1%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.46s forwards">
-      <rect x="363.8010447104779" y="192.14728922827575" width="26.198955289522097" height="34.260661404164516" rx="3"
+      <rect x="365.6782238412035" y="192.31281229976304" width="24.321776158796546" height="34.142153386220535" rx="3"
             fill="#e34c26" opacity="0.9"/>
-      <text x="376.8010447104779" y="206.14728922827575" text-anchor="middle"
+      <text x="377.6782238412035" y="206.31281229976304" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="8" fill="#e0def4" font-weight="bold">
         HTML
       </text>
-      <text x="376.8010447104779" y="217.14728922827575" text-anchor="middle"
+      <text x="377.6782238412035" y="217.31281229976304" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="7" fill="#e0def4" opacity="0.85">
         1%
       </text>
     </g>
 
     <g opacity="0" style="animation:fadeBadge 0.3s 0.52s forwards">
-      <rect x="363.8010447104779" y="226.40795063244028" width="26.198955289522097" height="13.592049367559731" rx="3"
+      <rect x="365.6782238412035" y="226.45496568598358" width="24.321776158796546" height="13.545034314016426" rx="3"
             fill="#dea584" opacity="0.9"/>
-      <text x="376.8010447104779" y="229.40795063244028" text-anchor="middle"
+      <text x="377.6782238412035" y="229.45496568598358" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="8" fill="#191724" font-weight="bold">
         Rust
       </text>
-      <text x="376.8010447104779" y="240.40795063244028" text-anchor="middle"
+      <text x="377.6782238412035" y="240.45496568598358" text-anchor="middle"
             font-family="'JetBrains Mono',monospace" font-size="7" fill="#191724" opacity="0.85">
         0%
       </text>
