@@ -3,7 +3,7 @@
 <pre>
 ※ sumitjhaa ──────────────────────────────────────────────
     OS.......................  Fedora, windows 11, Android 16
-    Uptime...................  <!--UPTIME-->26 years, 4 months, 15 days<!--/UPTIME-->
+    Uptime...................  <!--UPTIME-->26 years, 4 months, 16 days<!--/UPTIME-->
     Host.....................  Xorpass Tech. Corp
     Undergrad................  MNNIT Allahabad, Prayagraj
     IDE......................  zed, nano, vim, jupyter
@@ -28,7 +28,7 @@
     Github...................  <a href="https://github.com/sumitjhaa">sumitjhaa</a>
 
 ※ GitHub Stats ───────────────────────────────────────────
-    Repos....................  <!--REPOS-->17<!--/REPOS-->
+    Repos....................  <!--REPOS-->18<!--/REPOS-->
     Stars....................  <!--STARS-->0<!--/STARS-->
     Commits..................  <!--COMMITS-->376<!--/COMMITS-->
     Followers................  <!--FOLLOWERS-->2<!--/FOLLOWERS-->
