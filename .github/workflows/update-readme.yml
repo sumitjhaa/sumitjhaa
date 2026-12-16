@@ -1,0 +1,35 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # daily: stats, pinned projects, activity and the README refresh themselves
+  workflow_dispatch:
+  # Re-render right after code, asset or config changes; bot pushes with GITHUB_TOKEN don't retrigger this.
+  push:
+    branches: [main]
+    paths: ["profilegen/**", "assets/**", "tests/**", ".github/workflows/update-readme.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test   # a failing test stops the run before anything is committed
+        run: python -m unittest discover -s tests -t .
+      - name: Render
+        run: python -m profilegen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md img/
+          git diff --staged --quiet || git commit -m "chore: update profile $(date -u +%Y-%m-%d)"
+          git push
